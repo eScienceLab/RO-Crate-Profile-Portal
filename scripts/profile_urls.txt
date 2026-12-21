@@ -22,3 +22,4 @@ https://w3id.org/quilt/ro-crate/0.1
 https://w3id.org/quilt/ro-crate/0.2
 https://w3id.org/quilt/ro-crate/0.3
 https://w3id.org/ro/bg-crate/0.2
+https://w3id.org/souvenance/profile/1.0
